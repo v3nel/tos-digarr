@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr 是自托管的音乐发现应用：根据你的收听记录（ListenBrainz、Last.fm、Spotify、Plex、Jellyfin…）或心情发现新的艺人和专辑，推荐来自你选择的 AI 服务（OpenAI、Anthropic、Gemini、Ollama 或任何 OpenAI 兼容接口）。审核、试听后可发送到 Lidarr、slskd 或播放列表。 开源软件，采用 MIT 许可证。 支持：https://github.com/iuliandita/digarr/issues"
+release_note = "1. 软件包 2.5.0（Digarr 2.5.0）。</br>2. 隐私政策：https://v3nel.github.io/tos-digarr/</br>3. 网页界面：http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. 网页界面：http://<NAS-IP>:13000 需要 DockerEngine。 以非 root 用户（UID 1000）运行。 数据保存在应用数据目录 DockerAppData/digarr。 隐私政策：https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[zh-hk]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr 是自行託管的音樂探索應用程式：根據你的收聽記錄（ListenBrainz、Last.fm、Spotify、Plex、Jellyfin…）或心情探索新的藝人和專輯，推薦來自你選擇的 AI 服務（OpenAI、Anthropic、Gemini、Ollama 或任何 OpenAI 相容介面）。審核、試聽後可傳送到 Lidarr、slskd 或播放清單。 開源軟件，採用 MIT 授權條款。 支援：https://github.com/iuliandita/digarr/issues"
+release_note = "1. 軟件包 2.5.0（Digarr 2.5.0）。</br>2. 私隱政策：https://v3nel.github.io/tos-digarr/</br>3. 網頁介面：http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. 網頁介面：http://<NAS-IP>:13000 需要 DockerEngine。 以非 root 使用者（UID 1000）執行。 資料儲存在應用程式資料目錄 DockerAppData/digarr。 私隱政策：https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[en-us]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Open-source software, licensed under MIT. Support: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Package 2.5.0 (Digarr 2.5.0).</br>2. Privacy policy: https://v3nel.github.io/tos-digarr/</br>3. Web interface: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Web interface: http://<NAS-IP>:13000 Requires DockerEngine. Runs as a non-root user (UID 1000). Data is stored in the application data folder DockerAppData/digarr. Privacy policy: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[ko-kr]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. 오픈 소스 소프트웨어, MIT 라이선스. 지원: https://github.com/iuliandita/digarr/issues"
+release_note = "1. 패키지 2.5.0 (Digarr 2.5.0).</br>2. 개인정보 처리방침: https://v3nel.github.io/tos-digarr/</br>3. 웹 인터페이스: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. 웹 인터페이스: http://<NAS-IP>:13000 DockerEngine이 필요합니다. root가 아닌 사용자(UID 1000)로 실행됩니다. 데이터는 앱 데이터 폴더 DockerAppData/digarr에 저장됩니다. 개인정보 처리방침: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[ja-jp]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. オープンソースソフトウェア（MIT ライセンス）。 サポート：https://github.com/iuliandita/digarr/issues"
+release_note = "1. パッケージ 2.5.0（Digarr 2.5.0）。</br>2. プライバシーポリシー：https://v3nel.github.io/tos-digarr/</br>3. Web インターフェース：http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Web インターフェース：http://<NAS-IP>:13000 DockerEngine が必要です。 非 root ユーザー（UID 1000）で実行されます。 データはアプリデータフォルダー DockerAppData/digarr に保存されます。 プライバシーポリシー：https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[de-de]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Open-Source-Software unter der MIT-Lizenz. Support: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Paket 2.5.0 (Digarr 2.5.0).</br>2. Datenschutzerklärung: https://v3nel.github.io/tos-digarr/</br>3. Weboberfläche: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Weboberfläche: http://<NAS-IP>:13000 Erfordert DockerEngine. Läuft als Nicht-Root-Benutzer (UID 1000). Die Daten liegen im App-Datenordner DockerAppData/digarr. Datenschutzerklärung: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[fr-fr]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr est une app auto-hébergée de découverte musicale : elle trouve de nouveaux artistes et albums à partir de votre historique d'écoute (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) ou d'une ambiance, avec les recommandations du fournisseur d'IA de votre choix (OpenAI, Anthropic, Gemini, Ollama ou tout service compatible OpenAI). Vous validez, écoutez un extrait et envoyez ce qui vous plaît vers Lidarr, slskd ou une playlist. Logiciel libre sous licence MIT. Assistance : https://github.com/iuliandita/digarr/issues"
+release_note = "1. Paquet 2.5.0 (Digarr 2.5.0).</br>2. Politique de confidentialité : https://v3nel.github.io/tos-digarr/</br>3. Interface web : http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Interface web : http://<NAS-IP>:13000 Nécessite DockerEngine. S'exécute avec un utilisateur non root (UID 1000). Les données sont stockées dans le dossier de données de l'application DockerAppData/digarr. Politique de confidentialité : https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[it-it]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Software open source con licenza MIT. Supporto: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pacchetto 2.5.0 (Digarr 2.5.0).</br>2. Informativa sulla privacy: https://v3nel.github.io/tos-digarr/</br>3. Interfaccia web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Interfaccia web: http://<NAS-IP>:13000 Richiede DockerEngine. Viene eseguito come utente non root (UID 1000). I dati sono salvati nella cartella dati dell'app DockerAppData/digarr. Informativa sulla privacy: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[es-es]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Software de código abierto con licencia MIT. Soporte: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Paquete 2.5.0 (Digarr 2.5.0).</br>2. Política de privacidad: https://v3nel.github.io/tos-digarr/</br>3. Interfaz web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Interfaz web: http://<NAS-IP>:13000 Requiere DockerEngine. Se ejecuta como usuario no root (UID 1000). Los datos se guardan en la carpeta de datos de la aplicación DockerAppData/digarr. Política de privacidad: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[hu-hu]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Nyílt forráskódú szoftver, MIT licenc. Támogatás: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Csomag 2.5.0 (Digarr 2.5.0).</br>2. Adatvédelmi irányelvek: https://v3nel.github.io/tos-digarr/</br>3. Webes felület: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Webes felület: http://<NAS-IP>:13000 DockerEngine szükséges. Nem root felhasználóként fut (UID 1000). Az adatok az alkalmazás adatmappájában vannak: DockerAppData/digarr. Adatvédelmi irányelvek: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[pl-pl]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Oprogramowanie open source na licencji MIT. Wsparcie: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pakiet 2.5.0 (Digarr 2.5.0).</br>2. Polityka prywatności: https://v3nel.github.io/tos-digarr/</br>3. Interfejs WWW: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Interfejs WWW: http://<NAS-IP>:13000 Wymaga DockerEngine. Działa jako użytkownik inny niż root (UID 1000). Dane są przechowywane w folderze danych aplikacji DockerAppData/digarr. Polityka prywatności: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[tr-tr]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. MIT lisanslı açık kaynak yazılım. Destek: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Paket 2.5.0 (Digarr 2.5.0).</br>2. Gizlilik politikası: https://v3nel.github.io/tos-digarr/</br>3. Web arayüzü: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Web arayüzü: http://<NAS-IP>:13000 DockerEngine gerektirir. Root olmayan bir kullanıcıyla (UID 1000) çalışır. Veriler uygulama veri klasöründe saklanır: DockerAppData/digarr. Gizlilik politikası: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[ru-ru]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Программное обеспечение с открытым исходным кодом, лицензия MIT. Поддержка: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Пакет 2.5.0 (Digarr 2.5.0).</br>2. Политика конфиденциальности: https://v3nel.github.io/tos-digarr/</br>3. Веб-интерфейс: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Веб-интерфейс: http://<NAS-IP>:13000 Требуется DockerEngine. Работает от имени пользователя без прав root (UID 1000). Данные хранятся в папке данных приложения DockerAppData/digarr. Политика конфиденциальности: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[pt-pt]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Software de código aberto com licença MIT. Suporte: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pacote 2.5.0 (Digarr 2.5.0).</br>2. Política de privacidade: https://v3nel.github.io/tos-digarr/</br>3. Interface web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Interface web: http://<NAS-IP>:13000 Requer o DockerEngine. É executado como utilizador não root (UID 1000). Os dados são guardados na pasta de dados da aplicação DockerAppData/digarr. Política de privacidade: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[cs-cz]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Open-source software s licencí MIT. Podpora: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Balíček 2.5.0 (Digarr 2.5.0).</br>2. Zásady ochrany osobních údajů: https://v3nel.github.io/tos-digarr/</br>3. Webové rozhraní: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Webové rozhraní: http://<NAS-IP>:13000 Vyžaduje DockerEngine. Běží jako uživatel bez oprávnění root (UID 1000). Data jsou uložena ve složce dat aplikace DockerAppData/digarr. Zásady ochrany osobních údajů: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[da-dk]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Open source-software under MIT-licensen. Support: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pakke 2.5.0 (Digarr 2.5.0).</br>2. Privatlivspolitik: https://v3nel.github.io/tos-digarr/</br>3. Webgrænseflade: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Webgrænseflade: http://<NAS-IP>:13000 Kræver DockerEngine. Kører som en ikke-root-bruger (UID 1000). Data gemmes i appens datamappe DockerAppData/digarr. Privatlivspolitik: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[nl-nl]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Opensourcesoftware onder de MIT-licentie. Ondersteuning: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pakket 2.5.0 (Digarr 2.5.0).</br>2. Privacybeleid: https://v3nel.github.io/tos-digarr/</br>3. Webinterface: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Webinterface: http://<NAS-IP>:13000 Vereist DockerEngine. Draait als niet-rootgebruiker (UID 1000). Gegevens staan in de app-gegevensmap DockerAppData/digarr. Privacybeleid: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[nb-no]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Åpen kildekode-programvare under MIT-lisensen. Støtte: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pakke 2.5.0 (Digarr 2.5.0).</br>2. Personvernerklæring: https://v3nel.github.io/tos-digarr/</br>3. Webgrensesnitt: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Webgrensesnitt: http://<NAS-IP>:13000 Krever DockerEngine. Kjører som en ikke-root-bruker (UID 1000). Data lagres i appens datamappe DockerAppData/digarr. Personvernerklæring: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[sv-se]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Programvara med öppen källkod under MIT-licensen. Support: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Paket 2.5.0 (Digarr 2.5.0).</br>2. Integritetspolicy: https://v3nel.github.io/tos-digarr/</br>3. Webbgränssnitt: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Webbgränssnitt: http://<NAS-IP>:13000 Kräver DockerEngine. Körs som en användare utan root (UID 1000). Data lagras i appens datamapp DockerAppData/digarr. Integritetspolicy: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[el-gr]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Λογισμικό ανοιχτού κώδικα με άδεια MIT. Υποστήριξη: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Πακέτο 2.5.0 (Digarr 2.5.0).</br>2. Πολιτική απορρήτου: https://v3nel.github.io/tos-digarr/</br>3. Διεπαφή web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Διεπαφή web: http://<NAS-IP>:13000 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς δικαιώματα root (UID 1000). Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής DockerAppData/digarr. Πολιτική απορρήτου: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[ro-ro]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Software open source sub licența MIT. Asistență: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Pachet 2.5.0 (Digarr 2.5.0).</br>2. Politica de confidențialitate: https://v3nel.github.io/tos-digarr/</br>3. Interfață web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Interfață web: http://<NAS-IP>:13000 Necesită DockerEngine. Rulează ca utilizator non-root (UID 1000). Datele sunt stocate în folderul de date al aplicației DockerAppData/digarr. Politica de confidențialitate: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[th-th]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. ซอฟต์แวร์โอเพนซอร์ส ใช้สัญญาอนุญาต MIT การสนับสนุน: https://github.com/iuliandita/digarr/issues"
+release_note = "1. แพ็กเกจ 2.5.0 (Digarr 2.5.0)</br>2. นโยบายความเป็นส่วนตัว: https://v3nel.github.io/tos-digarr/</br>3. เว็บอินเทอร์เฟซ: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. เว็บอินเทอร์เฟซ: http://<NAS-IP>:13000 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 1000) ข้อมูลถูกเก็บไว้ในโฟลเดอร์ข้อมูลแอป DockerAppData/digarr นโยบายความเป็นส่วนตัว: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[vi-vn]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Phần mềm mã nguồn mở, giấy phép MIT. Hỗ trợ: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Gói 2.5.0 (Digarr 2.5.0).</br>2. Chính sách quyền riêng tư: https://v3nel.github.io/tos-digarr/</br>3. Giao diện web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Giao diện web: http://<NAS-IP>:13000 Cần DockerEngine. Chạy dưới người dùng không phải root (UID 1000). Dữ liệu được lưu trong thư mục dữ liệu ứng dụng DockerAppData/digarr. Chính sách quyền riêng tư: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[id-id]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. Perangkat lunak sumber terbuka dengan lisensi MIT. Dukungan: https://github.com/iuliandita/digarr/issues"
+release_note = "1. Paket 2.5.0 (Digarr 2.5.0).</br>2. Kebijakan privasi: https://v3nel.github.io/tos-digarr/</br>3. Antarmuka web: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. Antarmuka web: http://<NAS-IP>:13000 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (UID 1000). Data disimpan di folder data aplikasi DockerAppData/digarr. Kebijakan privasi: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[ar-sa]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. برنامج مفتوح المصدر بترخيص MIT. الدعم: https://github.com/iuliandita/digarr/issues"
+release_note = "1. الحزمة 2.5.0 (Digarr 2.5.0).</br>2. سياسة الخصوصية: https://v3nel.github.io/tos-digarr/</br>3. واجهة الويب: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. واجهة الويب: http://<NAS-IP>:13000 يتطلب DockerEngine. يعمل كمستخدم غير root (UID 1000). تُحفظ البيانات في مجلد بيانات التطبيق DockerAppData/digarr. سياسة الخصوصية: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."
+
+[he-il]
+name = "Digarr"
+auth = "Venel"
+descript = "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist. תוכנת קוד פתוח ברישיון MIT. תמיכה: https://github.com/iuliandita/digarr/issues"
+release_note = "1. חבילה 2.5.0 (Digarr 2.5.0).</br>2. מדיניות פרטיות: https://v3nel.github.io/tos-digarr/</br>3. ממשק אינטרנט: http://<NAS-IP>:13000"
+important = "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional. ממשק אינטרנט: http://<NAS-IP>:13000 דורש DockerEngine. פועל כמשתמש שאינו root (UID 1000). הנתונים נשמרים בתיקיית נתוני האפליקציה DockerAppData/digarr. מדיניות פרטיות: https://v3nel.github.io/tos-digarr/ Copyright (c) Iulian Dita."

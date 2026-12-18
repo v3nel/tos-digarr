@@ -1,0 +1,66 @@
+{
+  "app_id": "digarr",
+  "version": "2.5.0",
+  "license": "MIT",
+  "repository": "iuliandita/digarr",
+  "tag": "2.5.0",
+  "index_digest": "sha256:03b34dec7ac69a2cf5311db21ea2ade649e14a50d573d87a545199783d6c973f",
+  "resolved_on": "2026-12-17",
+  "registry": "https://registry-1.docker.io/v2/iuliandita/digarr/manifests/2.5.0",
+  "user": "1000:1000",
+  "ui": true,
+  "host_ports": [
+    13000
+  ],
+  "support_url": "https://github.com/iuliandita/digarr/issues",
+  "help_url": "https://v3nel.github.io/tos-digarr/",
+  "platforms": {
+    "x86_64": {
+      "oci_architecture": "amd64",
+      "manifest_digest": "sha256:05513c99bcfa8b1ccdb4001c75c254b395ca0e48fbaea2d4a695ca1f9d3d2f20"
+    },
+    "aarch64": {
+      "oci_architecture": "arm64",
+      "manifest_digest": "sha256:86453f0d64a34587a32bf4504a528c68f98e2799fd627a82693ffaab081d6b9c"
+    }
+  },
+  "image_config": {
+    "User": "bun",
+    "ExposedPorts": {
+      "3000/tcp": {}
+    },
+    "Volumes": {
+      "/app/backups": {},
+      "/app/data": {}
+    },
+    "Env": [
+      "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/bun-node-fallback-bin",
+      "BUN_RUNTIME_TRANSPILER_CACHE_PATH=0",
+      "BUN_INSTALL_BIN=/usr/local/bin",
+      "DIGARR_GIT_SHA=7619722b77d2537dc177ac67bc66a70f15e26390",
+      "DIGARR_CHANNEL=stable",
+      "DB_PATH=/app/data",
+      "NODE_ENV=production",
+      "PORT=3000"
+    ],
+    "Entrypoint": [
+      "/usr/local/bin/docker-entrypoint.sh"
+    ],
+    "Cmd": [
+      "bun",
+      "dist/server/index.js"
+    ],
+    "WorkingDir": "/app",
+    "Healthcheck": {
+      "Test": [
+        "CMD",
+        "/app/healthcheck.sh"
+      ],
+      "Interval": 30000000000,
+      "Timeout": 5000000000,
+      "StartPeriod": 30000000000,
+      "Retries": 3
+    }
+  },
+  "notes": "Each package pins the per-architecture manifest digest (tag@sha256). index_digest is the multi-arch list. No TZ is set."
+}

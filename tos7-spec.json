@@ -1,0 +1,148 @@
+{
+  "app_id": "digarr",
+  "name": "Digarr",
+  "image": "iuliandita/digarr",
+  "tag": "2.5.0",
+  "pkg_version": "2.5.0",
+  "license": "MIT",
+  "copyright": "Copyright (c) Iulian Dita.",
+  "official_url": "https://github.com/iuliandita/digarr",
+  "category": [
+    "Audio_Video_Entertainment",
+    "Artificial_Intelligence"
+  ],
+  "uid": 1000,
+  "gid": 1000,
+  "ui": {
+    "host_port": 13000,
+    "container_port": 3000,
+    "protocol": "http",
+    "path": "/"
+  },
+  "volumes": [
+    {
+      "host_subpath": "data",
+      "container_path": "/app/data",
+      "note": "embedded PostgreSQL database (PGlite): accounts, settings, recommendations"
+    },
+    {
+      "host_subpath": "backups",
+      "container_path": "/app/backups",
+      "note": "automatic pre-migration backups"
+    },
+    {
+      "host_subpath": "secrets",
+      "container_path": "/app/secrets",
+      "note": "encryption-key (mode 600) that seals saved API keys and tokens"
+    }
+  ],
+  "env": {
+    "PORT": "3000",
+    "DIGARR_ALLOW_INSECURE_COOKIES": "true"
+  },
+  "init_script": "key=/app/secrets/encryption-key\nif [ ! -s \"$key\" ]; then\n  umask 077\n  cat /proc/sys/kernel/random/uuid /proc/sys/kernel/random/uuid | tr -d '\\n-' | head -c 64 > \"$key.tmp\"\n  mv \"$key.tmp\" \"$key\"\nfi\nDIGARR_ENCRYPTION_KEY=$(cat \"$key\")\nexport DIGARR_ENCRYPTION_KEY\nexec /usr/local/bin/docker-entrypoint.sh bun dist/server/index.js\n",
+  "healthcheck": "image",
+  "limits": {
+    "cpus": "1.0",
+    "memory": "1024M"
+  },
+  "compose_notes": [
+    "ALLOWED_ORIGIN is left unset: Digarr then trusts the address the browser used (same-origin), so it works at http://<NAS-IP>:13000.",
+    "DIGARR_ALLOW_INSECURE_COOKIES=true allows sign-in over plain HTTP on the LAN. Use an HTTPS reverse proxy for remote access.",
+    "The encryption key is generated once into secrets/encryption-key and exported at start; it is never printed."
+  ],
+  "summary": {
+    "en-us": "Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist.",
+    "fr-fr": "Digarr est une app auto-hébergée de découverte musicale : elle trouve de nouveaux artistes et albums à partir de votre historique d'écoute (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) ou d'une ambiance, avec les recommandations du fournisseur d'IA de votre choix (OpenAI, Anthropic, Gemini, Ollama ou tout service compatible OpenAI). Vous validez, écoutez un extrait et envoyez ce qui vous plaît vers Lidarr, slskd ou une playlist.",
+    "zh-cn": "Digarr 是自托管的音乐发现应用：根据你的收听记录（ListenBrainz、Last.fm、Spotify、Plex、Jellyfin…）或心情发现新的艺人和专辑，推荐来自你选择的 AI 服务（OpenAI、Anthropic、Gemini、Ollama 或任何 OpenAI 兼容接口）。审核、试听后可发送到 Lidarr、slskd 或播放列表。",
+    "zh-hk": "Digarr 是自行託管的音樂探索應用程式：根據你的收聽記錄（ListenBrainz、Last.fm、Spotify、Plex、Jellyfin…）或心情探索新的藝人和專輯，推薦來自你選擇的 AI 服務（OpenAI、Anthropic、Gemini、Ollama 或任何 OpenAI 相容介面）。審核、試聽後可傳送到 Lidarr、slskd 或播放清單。"
+  },
+  "important": {
+    "en-us": "Open the web interface and create the first account right after installation: it becomes the administrator, and self-registration then closes. Configure your AI provider (OpenAI, Anthropic, Gemini, Ollama or an OpenAI-compatible URL) in the setup wizard or in Settings. Lidarr is optional."
+  },
+  "features_en": [
+    "Discovery from listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin, Emby, Subsonic, Discogs) or from a mood",
+    "Bring your own AI provider: OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint, configured in the web UI",
+    "Review, preview, approve or block suggestions; send approvals to Lidarr or slskd",
+    "Scheduled discovery modes and playlists exported to Spotify, Navidrome, Jellyfin, Emby, Plex or M3U/XSPF",
+    "Multi-user with per-user queues; embedded database (no extra container)"
+  ],
+  "usage_en": [
+    "Open <code>http://&lt;NAS-IP&gt;:13000</code> and create the first account (password of at least 12 characters). It becomes the administrator; local self-registration then closes.",
+    "In the setup wizard choose Lidarr, Emby or discovery-only, then set the <strong>AI provider</strong>: OpenAI, Anthropic, Gemini, Ollama (for a local model, for example <code>http://&lt;NAS-IP&gt;:11434</code>) or any OpenAI-compatible base URL, with its model and API key. You can change it later in Settings.",
+    "Connect listening sources (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) in Settings → Connections, then run a discovery mode.",
+    "Saved API keys are encrypted with the key in <code>secrets/encryption-key</code> (app data folder). Back up that file together with <code>data/</code>.",
+    "For access from outside your LAN, use an HTTPS reverse proxy."
+  ],
+  "privacy": {
+    "stored": [
+      "Accounts (user names, bcrypt/argon password hashes, sessions), your settings, connected-service credentials (encrypted with AES-256-GCM using the local encryption key), listening-history snapshots and recommendations."
+    ],
+    "network": [
+      "Only the services you configure are contacted: your AI provider receives discovery prompts (artist and album names from your library or history); a local model such as Ollama keeps these requests on your network.",
+      "Metadata services (MusicBrainz, Last.fm, ListenBrainz, Deezer, Spotify, Bandcamp, TIDAL) receive lookups for artists and albums; media servers and Lidarr/slskd that you connect receive the requests you make.",
+      "Embedded audio previews load from their providers in your browser.",
+      "Nothing is sent to the package author or to any analytics service."
+    ],
+    "security": [
+      "Service credentials are encrypted at rest with a random 256-bit key generated on first start (secrets/encryption-key, mode 600).",
+      "Self-registration closes after the first account; sessions use HttpOnly cookies."
+    ]
+  },
+  "smoke": {
+    "path": "/health",
+    "status": [
+      200
+    ],
+    "timeout_s": 180,
+    "persist_ignore_re": "^data/(base|global|pg_[a-z_]+)/",
+    "checks": [
+      {
+        "path": "/api/v1/auth/status",
+        "status": [
+          200
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/auth/register",
+        "json": {
+          "username": "tos7smoke",
+          "password": "tos7-smoke-password-123"
+        },
+        "headers": {
+          "Origin": "@ORIGIN@",
+          "Sec-Fetch-Site": "same-origin",
+          "X-Digarr-CSRF": "1"
+        },
+        "status": [
+          200,
+          201
+        ]
+      }
+    ],
+    "after_checks": [
+      {
+        "method": "POST",
+        "path": "/api/v1/auth/login",
+        "json": {
+          "username": "tos7smoke",
+          "password": "tos7-smoke-password-123"
+        },
+        "headers": {
+          "Origin": "@ORIGIN@",
+          "Sec-Fetch-Site": "same-origin",
+          "X-Digarr-CSRF": "1"
+        },
+        "status": [
+          200
+        ]
+      }
+    ]
+  },
+  "publisher": "Venel",
+  "github_owner": "v3nel",
+  "support_url": "https://github.com/iuliandita/digarr/issues",
+  "upstream_version": "2.5.0",
+  "extra_ports": []
+}

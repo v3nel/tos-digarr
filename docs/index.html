@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digarr for TerraMaster TOS 7 — help and privacy policy</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.55;color:#1f2937;background:#fff}
+h1{font-size:1.8em;margin-bottom:.2em}h2{margin-top:1.8em;border-bottom:1px solid #e5e7eb;padding-bottom:.2em}
+code,pre{background:#f3f4f6;border-radius:4px;padding:2px 5px;font-family:ui-monospace,Menlo,Consolas,monospace}
+nav a{margin-right:14px}.muted{color:#6b7280;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>Digarr for TerraMaster TOS 7</h1>
+<p class="muted">Package 2.5.0 (upstream 2.5.0) · publisher Venel · license of the application: MIT</p>
+<nav><a href="#usage">How to use</a><a href="#details">Technical details</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a></nav>
+<p>Digarr is a self-hosted music discovery app: it finds new artists and albums from your listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) or from a mood, with recommendations from the AI provider of your choice (OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint). Review, preview and send what you like to Lidarr, slskd or a playlist.</p>
+<h2>Features</h2>
+<ul>
+<li>Discovery from listening history (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin, Emby, Subsonic, Discogs) or from a mood</li>
+<li>Bring your own AI provider: OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint, configured in the web UI</li>
+<li>Review, preview, approve or block suggestions; send approvals to Lidarr or slskd</li>
+<li>Scheduled discovery modes and playlists exported to Spotify, Navidrome, Jellyfin, Emby, Plex or M3U/XSPF</li>
+<li>Multi-user with per-user queues; embedded database (no extra container)</li>
+</ul>
+<h2 id="usage">How to use</h2>
+<ol>
+<li>Install DockerEngine from the TOS App Center if it is not installed yet, then install Digarr.</li>
+<li>Open the app from the TOS desktop or go to <code>http://&lt;NAS-IP&gt;:13000</code>.</li>
+<li>Open <code>http://&lt;NAS-IP&gt;:13000</code> and create the first account (password of at least 12 characters). It becomes the administrator; local self-registration then closes.</li>
+<li>In the setup wizard choose Lidarr, Emby or discovery-only, then set the <strong>AI provider</strong>: OpenAI, Anthropic, Gemini, Ollama (for a local model, for example <code>http://&lt;NAS-IP&gt;:11434</code>) or any OpenAI-compatible base URL, with its model and API key. You can change it later in Settings.</li>
+<li>Connect listening sources (ListenBrainz, Last.fm, Spotify, Plex, Jellyfin…) in Settings → Connections, then run a discovery mode.</li>
+<li>Saved API keys are encrypted with the key in <code>secrets/encryption-key</code> (app data folder). Back up that file together with <code>data/</code>.</li>
+<li>For access from outside your LAN, use an HTTPS reverse proxy.</li>
+</ol>
+<h2 id="details">Technical details</h2>
+<ul>
+<li>Docker image: <code>iuliandita/digarr:2.5.0</code> from Docker Hub, pinned by digest for x86_64 and aarch64.</li>
+<li>Runs as non-root UID:GID <code>1000:1000</code>; no privileged mode, no host network.</li>
+<li>Ports (NAS → container):<ul>
+<li>13000 → 3000 (web interface, http)</li>
+</ul></li>
+<li>Data folders (NAS → container):<ul>
+<li>DockerAppData/digarr/data → /app/data</li>
+<li>DockerAppData/digarr/backups → /app/backups</li>
+<li>DockerAppData/digarr/secrets → /app/secrets</li>
+</ul></li>
+<li>No timezone is forced: the app uses the NAS timezone.</li>
+</ul>
+<h2 id="privacy">Privacy policy</h2>
+<p class="muted">Last updated: 2026-12-17. The same text is kept in <a href="https://github.com/v3nel/tos-digarr/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
+<h3>1. Who is responsible</h3>
+<p>The app is self-hosted on your NAS. You are the only controller of its data. The package author (Venel) runs no server for it and receives no data: no telemetry, analytics or crash reports are added.</p>
+<h3>2. What is stored, and where</h3>
+<ul>
+<li>Accounts (user names, bcrypt/argon password hashes, sessions), your settings, connected-service credentials (encrypted with AES-256-GCM using the local encryption key), listening-history snapshots and recommendations.</li>
+<li>DockerAppData/digarr/data (mounted at /app/data): embedded PostgreSQL database (PGlite): accounts, settings, recommendations</li>
+<li>DockerAppData/digarr/backups (mounted at /app/backups): automatic pre-migration backups</li>
+<li>DockerAppData/digarr/secrets (mounted at /app/secrets): encryption-key (mode 600) that seals saved API keys and tokens</li>
+</ul>
+<h3>3. Retention period</h3>
+<p>Data is kept on your NAS until you delete it in the application or remove the application data folder. Container logs are rotated automatically (3 files of 10 MB). Uninstalling keeps the data folder unless you choose to delete the application data; then it is removed.</p>
+<h3>4. Your rights</h3>
+<p>You can access, export, correct and delete the data directly: with the TOS file manager (folder DockerAppData/digarr), inside the application, or by uninstalling with "delete data". If other people use your instance, you answer their requests (GDPR articles 15 to 21 where they apply).</p>
+<h3>5. Security measures</h3>
+<ul>
+<li>The containers run as a non-root user (UID:GID 1000:1000), with all Linux capabilities dropped and no-new-privileges set.</li>
+<li>No privileged mode, no host network, no Docker socket and no reserved TOS system port are used.</li>
+<li>The image is pulled from Docker Hub and pinned by digest (iuliandita/digarr:2.5.0).</li>
+<li>Service credentials are encrypted at rest with a random 256-bit key generated on first start (secrets/encryption-key, mode 600).</li>
+<li>Self-registration closes after the first account; sessions use HttpOnly cookies.</li>
+<li>Keep the NAS and the app updated, use strong passwords, and do not expose the port to the Internet without an HTTPS reverse proxy.</li>
+</ul>
+<h3>6. Sharing with third parties</h3>
+<p>The package shares nothing. Network connections made by the application:</p>
+<ul>
+<li>Only the services you configure are contacted: your AI provider receives discovery prompts (artist and album names from your library or history); a local model such as Ollama keeps these requests on your network.</li>
+<li>Metadata services (MusicBrainz, Last.fm, ListenBrainz, Deezer, Spotify, Bandcamp, TIDAL) receive lookups for artists and albums; media servers and Lidarr/slskd that you connect receive the requests you make.</li>
+<li>Embedded audio previews load from their providers in your browser.</li>
+<li>Nothing is sent to the package author or to any analytics service.</li>
+</ul>
+<h3>7. Deletion channel and contact</h3>
+<ul>
+<li>Delete all data: App Center → Digarr → Uninstall → delete application data, or delete DockerAppData/digarr.</li>
+<li>Package or policy questions: <a href="https://github.com/v3nel/tos-digarr/issues">https://github.com/v3nel/tos-digarr/issues</a> (do not post personal data).</li>
+</ul>
+<h2 id="support">Support</h2>
+<ul>
+<li>Package: <a href="https://github.com/v3nel/tos-digarr">https://github.com/v3nel/tos-digarr</a></li>
+<li>Application (upstream): <a href="https://github.com/iuliandita/digarr">https://github.com/iuliandita/digarr</a> · issues: <a href="https://github.com/iuliandita/digarr/issues">https://github.com/iuliandita/digarr/issues</a></li>
+</ul>
+</body>
+</html>

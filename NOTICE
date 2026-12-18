@@ -1,0 +1,9 @@
+This repository packages Digarr for TerraMaster TOS 7.
+
+Digarr: https://github.com/iuliandita/digarr
+License of Digarr: MIT. Copyright (c) Iulian Dita.
+The package does not modify or redistribute the application: it references the
+upstream Docker Hub image iuliandita/digarr:2.5.0, pinned by digest.
+
+The packaging files in this repository (compose files, metadata, scripts,
+documentation) are MIT-licensed, see LICENSE.
