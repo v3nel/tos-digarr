@@ -40,7 +40,7 @@
     "PORT": "3000",
     "DIGARR_ALLOW_INSECURE_COOKIES": "true"
   },
-  "init_script": "key=/app/secrets/encryption-key\nif [ ! -s \"$key\" ]; then\n  umask 077\n  cat /proc/sys/kernel/random/uuid /proc/sys/kernel/random/uuid | tr -d '\\n-' | head -c 64 > \"$key.tmp\"\n  mv \"$key.tmp\" \"$key\"\nfi\nDIGARR_ENCRYPTION_KEY=$(cat \"$key\")\nexport DIGARR_ENCRYPTION_KEY\nexec /usr/local/bin/docker-entrypoint.sh bun dist/server/index.js\n",
+  "init_script": "key=/app/secrets/encryption-key\nchmod 700 /app/secrets 2>/dev/null || true\nif [ ! -s \"$key\" ]; then\n  umask 077\n  cat /proc/sys/kernel/random/uuid /proc/sys/kernel/random/uuid | tr -d '\\n-' | head -c 64 > \"$key.tmp\"\n  chmod 600 \"$key.tmp\" 2>/dev/null || true\n  mv \"$key.tmp\" \"$key\"\nfi\nchmod 600 \"$key\" 2>/dev/null || true\nDIGARR_ENCRYPTION_KEY=$(cat \"$key\")\nexport DIGARR_ENCRYPTION_KEY\nexec /usr/local/bin/docker-entrypoint.sh bun dist/server/index.js\n",
   "healthcheck": "image",
   "limits": {
     "cpus": "1.0",

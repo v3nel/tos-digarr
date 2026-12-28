@@ -18,12 +18,16 @@ services:
       - -c
       - |
         set -eu
+        umask 077
         key=/app/secrets/encryption-key
+        chmod 700 /app/secrets 2>/dev/null || true
         if [ ! -s "$$key" ]; then
           umask 077
           cat /proc/sys/kernel/random/uuid /proc/sys/kernel/random/uuid | tr -d '\n-' | head -c 64 > "$$key.tmp"
+          chmod 600 "$$key.tmp" 2>/dev/null || true
           mv "$$key.tmp" "$$key"
         fi
+        chmod 600 "$$key" 2>/dev/null || true
         DIGARR_ENCRYPTION_KEY=$$(cat "$$key")
         export DIGARR_ENCRYPTION_KEY
         exec /usr/local/bin/docker-entrypoint.sh bun dist/server/index.js
@@ -42,6 +46,8 @@ services:
       timeout: 5s
       retries: 3
       start_period: 30s
+    init: true
+    stop_grace_period: 30s
     cap_drop:
       - ALL
     security_opt:
