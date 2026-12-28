@@ -29,7 +29,7 @@ TOS 7 App Center package (Docker, x86_64 and aarch64) of [Digarr](https://github
 | Item | Value |
 |---|---|
 | App ID | digarr |
-| Package version | 2.5.0 |
+| Package version | 2.5.1 |
 | Image | iuliandita/digarr:2.5.0 (Docker Hub) |
 | Multi-arch index digest | sha256:03b34dec7ac69a2cf5311db21ea2ade649e14a50d573d87a545199783d6c973f |
 | x86_64 digest | sha256:05513c99bcfa8b1ccdb4001c75c254b395ca0e48fbaea2d4a695ca1f9d3d2f20 |
@@ -53,8 +53,8 @@ Data folders:
 Archives (dist/):
 
 ~~~
-c0df22d636901fd940cc0f6d43898ce76d62217fd659932a80d8947cf2f459be  digarr_x86_64.tar.gz
-41a0b3a4815b28b3947bbada6ba66da59fade14315ac911787f3f6f638690782  digarr_aarch64.tar.gz
+6f99b6d1e5cd5d15983a02dbf725daa3a6c7e76b69bd4b494810f7f7c67a2ded  digarr_x86_64.tar.gz
+ddcb0000e1f96b41555a95b7e09e79abd1cb8644a236812d811282ff9a1c69ef  digarr_aarch64.tar.gz
 ~~~
 
 ## Build and test
